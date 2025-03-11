@@ -1,5 +1,7 @@
-## Install .ISO
+## 3.1.1 Download .ISO
+
 **Link** - https://shop.netgate.com/cart
 
-Go link above
+_Go to the link I provided above and complete the purchase by saying chechout (don't worry, it's free), then create an account, you will receive an e-mail from Netgate to the e-mail address of the account you created, click on the download link in that e-mail to start the download and proceed to the next step._
 
+## 3.1.2 Installation pfsense on VMmanager
