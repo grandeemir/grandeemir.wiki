@@ -16,7 +16,7 @@ My homelab consists of the following components:
 All these components are running as virtual machines on **Virtual Machine Manager**.
 
 ## 3. Setup Steps
-### 3.1 pfSense Installation
+### [pfsense Installation](https://github.com/grandeemir/grandeemir/wiki/Pfsense)
 - Download the pfSense ISO and install it as a virtual machine.
 - Configure firewall and DHCP settings.
 - Set up security rules and policies.
